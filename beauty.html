@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GlowBeauty</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #fff;
+            color: #333;
+        }
+
+        /* Navbar */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background: #ffb6c1;
+        }
+
+        .logo {
+            font-size: 28px;
+            color: #fff;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #fff;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+            url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9");
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+        }
+
+        .hero p {
+            margin: 10px 0;
+            font-size: 18px;
+        }
+
+        .hero button {
+            padding: 12px 25px;
+            border: none;
+            background: #ff69b4;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 25px;
+        }
+
+        .hero button:hover {
+            background: #ff1493;
+        }
+
+        /* Products */
+        .products {
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .products h2 {
+            margin-bottom: 40px;
+            font-size: 32px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 15px 15px 0 0;
+        }
+
+        .card h3 {
+            margin: 15px 0 5px;
+        }
+
+        .card p {
+            margin-bottom: 15px;
+            color: #ff1493;
+            font-weight: bold;
+        }
+
+        /* About */
+        .about {
+            background: #ffe4e1;
+            padding: 50px 40px;
+            text-align: center;
+        }
+
+        .about h2 {
+            margin-bottom: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background: #ffb6c1;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h1 class="logo">GlowBeauty</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Enhance Your Natural Beauty</h2>
+        <p>Premium skincare & makeup products</p>
+        <button>Shop Now</button>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <h2>Our Products</h2>
+        <div class="product-grid">
+
+            <div class="card">
+                <img src="https://images-static.nykaa.com/media/catalog/product/b/5/b560771773602685448_2.png?tr=w-500" alt="Lipstick">
+                <h3>Luxury Lipstick</h3>
+                <p>₹799</p>
+            </div>
+
+            <div class="card">
+                <img src="https://m.media-amazon.com/images/I/71HBXp-2RjL._AC_UF350,350_QL80_.jpg" alt="Foundation">
+                <h3>Silk Foundation</h3>
+                <p>₹1299</p>
+            </div>
+
+            <div class="card">
+                <img src="https://ponds.in/cdn/shop/articles/287806793_3076123729364405_834871773639220061_n.jpg?v=1675836002" alt="Serum">
+                <h3>Glow Serum</h3>
+                <p>₹999</p>
+            </div>
+
+            <div class="card">
+                <img src="https://hasanoud.com/cdn/shop/articles/unnamed-2022-08-17T133329.142.png?v=1690461901" alt="Perfume">
+                <h3>Floral Perfume</h3>
+                <p>₹1499</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>
+            GlowBeauty brings you carefully curated beauty products
+            made with love, care, and quality ingredients to help you
+            feel confident every day.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>📧 glowbeauty@gmail.com | 📞 +91 98765 43210</p>
+        <p>© 2026 GlowBeauty. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
